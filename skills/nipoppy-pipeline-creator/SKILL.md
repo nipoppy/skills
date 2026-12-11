@@ -37,7 +37,7 @@ license: MIT
 
 1. Get a Boutiques descriptor for the target tool version, and check it with `bosh validate <DESCRIPTOR>`.
 2. Look for an existing bundle of the same tool: a path the user gives, a sibling `<name>-<version>/` directory, or `nipoppy pipeline search <name>`.  
-   To use one from Zenodo, ask the user to download a local copy.
+   To use one from Zenodo, read its files at `https://zenodo.org/api/records/<ID>/files/<FILE>/content`.
 3. If a bundle for the target version already exists, locally or on Zenodo, tell the user where it is (path or Zenodo ID).
    Stop unless they want a new one.
 

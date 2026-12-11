@@ -46,7 +46,7 @@ It can be wrong.
     Otherwise, delete it and report it.
   - **`list` changed:** wrap the value in a list, or unwrap it.
   - **`value-choices` changed:** make sure the value is still allowed.
-  - **New required input:** give it a value, as in Step 3.2 of [new-pipeline.md](new-pipeline.md).
+  - **New required input:** give it a value, as in Step 3.3 of [new-pipeline.md](new-pipeline.md).
 - **Tracker:**
   - Change a path only if its output was renamed or moved, and remove it if the output is no longer produced.
   - Keep the path when the evidence is unclear.
