@@ -1,10 +1,10 @@
 ---
-name: nipoppy-pipeline-creator
+name: nipoppy-pipeline-config-creator
 description: Creates the configuration files that let Nipoppy run a neuroimaging command-line tool. Use when a user wants to add a tool or pipeline to Nipoppy, or adapt an existing Nipoppy pipeline to a newer version of its tool.
 license: MIT
 ---
 
-# Nipoppy pipeline creator
+# Nipoppy pipeline config creator
 
 ## Important rules
 
